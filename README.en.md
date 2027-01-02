@@ -117,6 +117,8 @@ Every chart is dependency-free inline SVG. Tap any point to read its value, and 
 
 **Try the demo.** Open <https://leenlbma.github.io/freebody/#demo>, or use 我的 › 帮助与自检 › 试用演示数据 (Me › Help › Try demo data), to load four weeks of fictional records. Demo data lives only in the current page and never writes over your own; tap 退出演示 (Exit demo) to go back.
 
+**Bulk CSV import.** Go to 我的 › 批量导入 CSV (Me › Bulk CSV import) to download a template or import records. See the [CSV import guide](docs/csv-import.en.md) for supported headers and an example.
+
 **Device self-check.** 我的 › 帮助与自检 › 设备自检 (Me › Help › Device self-check) tests offline support, storage, link import, safe areas and more in this browser. The report contains no records and can be pasted into an issue. For manual device testing, see [docs/device-test.en.md](docs/device-test.en.md).
 
 **Add it to your home screen.** FreeBody is a progressive web app (PWA). Open it once over https, from the link above or your own server, and you can install it like a native app and use it offline. Primary records stay in localStorage and local recovery points in same-origin IndexedDB either way.
